@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0.429",
-    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.429",
-    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.429/B-LIVE-Setup-0.1.0.429.exe",
-    "notes":  "Leitor de placar (OCR): le numeros do placar na imagem e manda para os GCs (menu Ferramentas).",
-    "date":  "2026-12-07"
+    "version":  "0.1.0.447",
+    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.447",
+    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.447/B-LIVE-Setup-0.1.0.447.exe",
+    "notes":  "Engrenagem do Stream corrigida; PlayList de inputs; Undo; atalhos novos (vMix 30, Zoom, PTZ virtual, KeyPress); 59,94i e 50i; gravacao com formato escolhido; Data Sources com abas do Excel e Montar tudo.",
+    "date":  "2026-12-08"
 }

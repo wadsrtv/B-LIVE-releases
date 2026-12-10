@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0.448",
-    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.448",
-    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.448/B-LIVE-Setup-0.1.0.448.exe",
-    "notes":  "Gravacao preta corrigida (Output apontando para input apagado); camera NVIDIA Broadcast com recorte nao fecha mais o programa; Bit Rate nunca 0.",
-    "date":  "2026-12-09"
+    "version":  "0.1.0.465",
+    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.465",
+    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.465/B-LIVE-Setup-0.1.0.465.exe",
+    "notes":  "Leitor de placar le numeros de LED (placar virtual), troca em 0,1 s e guarda a configuracao sozinho; modelos .bplacar. 76 GCs de futebol no B-GC. Timecode nas gravacoes e no NDI. Frame sync nas cameras. Janela do Replay (previa).",
+    "date":  "2026-12-10"
 }

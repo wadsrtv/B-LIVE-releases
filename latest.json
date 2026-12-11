@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0.465",
-    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.465",
-    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.465/B-LIVE-Setup-0.1.0.465.exe",
-    "notes":  "Leitor de placar le numeros de LED (placar virtual), troca em 0,1 s e guarda a configuracao sozinho; modelos .bplacar. 76 GCs de futebol no B-GC. Timecode nas gravacoes e no NDI. Frame sync nas cameras. Janela do Replay (previa).",
-    "date":  "2026-12-10"
+    "version":  "0.1.0.472",
+    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.472",
+    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.472/B-LIVE-Setup-0.1.0.472.exe",
+    "notes":  "Replay completo para o operador: escolher câmeras, buffer, qualidade e onde gravar (memória ou disco/SSD, pasta por câmera) na tela do Instant Replay; abas de lances 1 a 20 com etiqueta; MARK IN/OUT e -5/-10/-20 s; comandos em A, B ou A + B; Quad View; multiview das câmeras no mesmo instante do replay durante o play; tocar todos, Loop, velocidade de 5 a 200%; exportar lance em MP4; atalhos de teclado e funções de Replay na Shortcuts, Stream Deck e Companion.",
+    "date":  "2026-12-11"
 }

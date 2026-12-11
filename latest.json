@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0.472",
-    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.472",
-    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.472/B-LIVE-Setup-0.1.0.472.exe",
-    "notes":  "Replay completo para o operador: escolher câmeras, buffer, qualidade e onde gravar (memória ou disco/SSD, pasta por câmera) na tela do Instant Replay; abas de lances 1 a 20 com etiqueta; MARK IN/OUT e -5/-10/-20 s; comandos em A, B ou A + B; Quad View; multiview das câmeras no mesmo instante do replay durante o play; tocar todos, Loop, velocidade de 5 a 200%; exportar lance em MP4; atalhos de teclado e funções de Replay na Shortcuts, Stream Deck e Companion.",
+    "version":  "0.1.0.473",
+    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.473",
+    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.473/B-LIVE-Setup-0.1.0.473.exe",
+    "notes":  "Novo: input Telestrator (desenhar por cima do video). Caneta, marca-texto, seta, linha, circulo, retangulo, destaque, numeros 1 a 20, carimbos e laser. Janela de desenho no B-LIVE e pagina /telestrator/ para tablet (Settings \u003e Web Controller \u003e Telestrator). API: TelestratorStroke, TelestratorUndo, TelestratorClear, TelestratorOpen.",
     "date":  "2026-12-11"
 }

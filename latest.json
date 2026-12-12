@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0.474",
-    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.474",
-    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.474/B-LIVE-Setup-0.1.0.474.exe",
-    "notes":  "Virtual Set em qualquer computador: os cenarios virtuais (catolico, jornal, podcasts, talk show) agora vem no instalador. Projetos feitos em outro computador acham os cenarios sozinhos.",
-    "date":  "2026-12-11"
+    "version":  "0.1.0.478",
+    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.478",
+    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.478/B-LIVE-Setup-0.1.0.478.exe",
+    "notes":  "Saidas e miniaturas mais leves (menos quadros perdidos), o B-LIVE escolhe a placa de video mais forte, ReBAR em Performance, Save As com Bundle, Output 1 no menu do External, Virtual Set sem verde no movimento, botao Enviar log, Merge com input dentro de camada, overlay no Preview pelo botao direito, Add Input mais rapido.",
+    "date":  "2026-12-12"
 }

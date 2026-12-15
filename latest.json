@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0.478",
-    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.478",
-    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.478/B-LIVE-Setup-0.1.0.478.exe",
-    "notes":  "Saidas e miniaturas mais leves (menos quadros perdidos), o B-LIVE escolhe a placa de video mais forte, ReBAR em Performance, Save As com Bundle, Output 1 no menu do External, Virtual Set sem verde no movimento, botao Enviar log, Merge com input dentro de camada, overlay no Preview pelo botao direito, Add Input mais rapido.",
-    "date":  "2026-12-12"
+    "version":  "0.1.0.482",
+    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.482",
+    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.482/B-LIVE-Setup-0.1.0.482.exe",
+    "notes":  "Web Browser: o clique do mouse na pagina acerta os botoes em qualquer formato de Programa e com zoom/recorte no input (ex.: tela cheia do YouTube).",
+    "date":  "2026-12-14"
 }

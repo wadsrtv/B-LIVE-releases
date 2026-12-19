@@ -94,6 +94,7 @@ O código é aberto sob a licença **GPL**, a mesma do OBS Studio, que é o moto
 ## Atualizações
 
 <!-- ATUALIZACOES: o script de release acrescenta a versão nova logo abaixo desta linha -->
+- **0.1.0.488** (19/12/2026): Replay: Play leva ao ar sozinho (Stinger 1 se houver, senao Fade ou Cut, a escolha do operador) e volta ao input anterior no fim do lance; barra do tempo do lance com os 10 s finais em vermelho; atalhos da janela do Replay voltaram a funcionar.
 - **0.1.0.482** (15/12/2026): Web Browser: o clique do mouse na página acerta os botões em qualquer formato de Programa e com zoom ou recorte no input (ex.: tela cheia do YouTube).
 - **0.1.0.478** (12/12/2026): saídas e miniaturas mais leves (menos quadros perdidos), o B-LIVE escolhe a placa de vídeo mais forte, ReBAR em Performance, Save As com Bundle, Output 1 no menu do External, Virtual Set sem verde no movimento, botão Enviar log, Merge com input dentro de camada, overlay no Preview pelo botão direito, Add Input mais rápido.
 - **0.1.0.474** (11/12/2026): os cenários virtuais (católico, jornal, podcasts, talk show) agora vêm no instalador; projetos feitos em outro computador acham os cenários sozinhos.

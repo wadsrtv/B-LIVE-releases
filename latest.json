@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0.482",
-    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.482",
-    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.482/B-LIVE-Setup-0.1.0.482.exe",
-    "notes":  "Web Browser: o clique do mouse na pagina acerta os botoes em qualquer formato de Programa e com zoom/recorte no input (ex.: tela cheia do YouTube).",
-    "date":  "2026-12-14"
+    "version":  "0.1.0.488",
+    "url":  "https://github.com/wadsrtv/B-LIVE-releases/releases/tag/v0.1.0.488",
+    "file":  "https://github.com/wadsrtv/B-LIVE-releases/releases/download/v0.1.0.488/B-LIVE-Setup-0.1.0.488.exe",
+    "notes":  "Replay: Play leva ao ar sozinho (Stinger 1 se houver, senao Fade ou Cut, a escolha do operador) e volta ao input anterior no fim do lance; barra do tempo do lance com os 10 s finais em vermelho; atalhos da janela do Replay voltaram a funcionar.",
+    "date":  "2026-12-19"
 }
